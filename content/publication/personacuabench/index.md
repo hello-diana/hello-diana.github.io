@@ -38,10 +38,16 @@ tags:
   - Computer-Use Agents
   - Human-AI Interaction
   - Agent Evaluation
-featured: false
+featured: true
+weight: 70
 url_pdf: 'https://arxiv.org/abs/2610.22990'
 url_code: 'https://github.com/MatrAIx-ai/PersonaCUABench'
 url_project: 'https://matraix.ai/research/persona-cua.html'
+image:
+  caption: 'PersonaCUABench overview, reproduced from Figure 1 of [Li et al., arXiv:2610.22990](https://arxiv.org/abs/2610.22990) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).'
+  focal_point: 'Smart'
+  preview_only: false
+  alt_text: 'PersonaCUABench overview showing 74 tasks, 44 personas, persona-conditioned requests, dialogue-only computer-use interactions, and separate task-completion and user-satisfaction scores.'
 ---
 
 **PersonaCUABench** evaluates computer-use agents through the people they serve. It holds tasks fixed while varying user personas, letting agents interact with requests that may omit requirements, add constraints, or call for approval before consequential actions.

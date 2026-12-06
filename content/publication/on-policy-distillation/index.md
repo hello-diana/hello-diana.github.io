@@ -16,9 +16,15 @@ tags:
   - Vision-Language Models
   - Knowledge Distillation
   - Model Reliability
-featured: false
+featured: true
+weight: 80
 url_pdf: 'https://arxiv.org/abs/2610.20989'
 url_code: 'https://github.com/ffy208/opd-inherits-teacher-vlm'
+image:
+  caption: 'Figure 1 from the paper: accuracy, completion, and rollout termination under on-policy distillation and supervised fine-tuning.'
+  focal_point: 'Smart'
+  preview_only: false
+  alt_text: 'Four plots comparing SFT and on-policy distillation: ChartQA and Geometry3K accuracy, Geometry3K completion rates, and rollout termination during OPD from base and SFT students.'
 ---
 
 This work compares **on-policy distillation** with filtered supervised fine-tuning in vision-language models. It examines how teacher supervision on student-generated trajectories affects both answer accuracy and the ability to complete a response.

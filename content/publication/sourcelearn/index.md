@@ -25,7 +25,8 @@ tags:
   - LLM Agents
   - Agent Memory
   - Source Learning
-featured: false
+featured: true
+weight: 90
 url_pdf: 'https://arxiv.org/abs/2610.02150'
 ---
 
