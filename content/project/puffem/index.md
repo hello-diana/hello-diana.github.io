@@ -24,4 +24,4 @@ Understanding vaping behavior and nicotine intake is essential for addiction res
 
 ![PuffEM's embedded sensing pipeline and the companion mobile-app data flow.](pipeline.png)
 
-**My role.** I co-led this project (equal first-authorship). We validated PuffEM in the lab across three ENDS devices and in a five-day in-the-wild deployment that demonstrated high usability and low burden. The work was published at **ACM/IEEE CHASE 2025**.
+We validated PuffEM in the lab across three ENDS devices and in a five-day in-the-wild deployment that demonstrated high usability and low burden. The work was published at **ACM/IEEE CHASE 2025**.

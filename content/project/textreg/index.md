@@ -28,4 +28,4 @@ Large language models are highly sensitive to their prompts, and iterative promp
 
 ![The TextReg pipeline: Dual-Evidence Gradient Purification, Semantic Edit Regularization, and Regularization-Guided Prompt Update (adapted from the paper).](framework.png)
 
-**My role.** I am a co-author on this collaboration. Across multiple reasoning benchmarks, TextReg substantially improves out-of-distribution generalization, with accuracy gains of up to +11.8% over TextGrad and +16.5% over REVOLVE.
+Across multiple reasoning benchmarks, TextReg substantially improves out-of-distribution generalization, with accuracy gains of up to +11.8% over TextGrad and +16.5% over REVOLVE.

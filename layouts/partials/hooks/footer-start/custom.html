@@ -1,0 +1,9 @@
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const navigation = document.getElementById('nav-menu');
+    const toggle = document.getElementById('nav-toggle');
+    navigation?.addEventListener('click', (event) => {
+      if (event.target.closest('a') && toggle) toggle.checked = false;
+    });
+  });
+</script>

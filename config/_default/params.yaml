@@ -14,7 +14,7 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'Yiyang "Diana" Wang is a Computer Science Ph.D. student at Georgia Tech researching agentic and human-centered AI, multi-agent systems, self-distillation, computer-use agents, and AI for health.'
+    description: 'Yiyang "Diana" Wang is a Georgia Tech CS Ph.D. student building AI agents that learn, collaborate, and work with people. Research in multi-agent systems, self-distillation, and human-centered AI, with industry experience at Amazon, Microsoft AI (MAI), and Dolby.'
     twitter: 'DianaYiyangWang'
   analytics:
     google_analytics: ''
@@ -49,7 +49,7 @@ footer:
 
 # Localization
 locale:
-  date_format: 'Jan 2, 2006'
+  date_format: 'Jan 2006'
   time_format: '3:04 PM'
 
 # Site features

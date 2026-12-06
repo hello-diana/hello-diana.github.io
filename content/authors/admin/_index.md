@@ -9,7 +9,7 @@ linkTitle: Yiyang Wang
 name_pronunciation: 
 
 # Full name (for SEO)
-first_name: Diana
+first_name: Yiyang
 last_name: Wang
 
 # Status emoji
@@ -24,6 +24,19 @@ highlight_name: true
 
 # Role/position/tagline
 role: Ph.D. Student in Computer Science
+headline: AI agents that learn, collaborate, and work with people.
+research_label: LLMs · Multi-Agent Systems · Human-Centered AI
+
+highlights:
+  - title: EMNLP 2026 · Oral
+    detail: MASCOT
+    url: /publication/mascot/
+  - title: EMNLP 2024 · Oral
+    detail: AgentReview
+    url: /publication/emnlp24_agentreview/
+  - title: Best Paper Award
+    detail: Scito2M · Good Data @ AAAI 2025
+    url: /publication/jin-scito-2-m-2024/
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -38,25 +51,27 @@ profiles:
     label: E-mail Me
   - icon: brands/x
     url: https://x.com/DianaYiyangWang
+    label: X
   - icon: brands/instagram
     url: https://www.instagram.com/diana.wyy/
+    label: Instagram
   - icon: brands/github
     url: https://github.com/hello-diana
+    label: GitHub
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/yiyang-wang-diana/
+    label: LinkedIn
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=wdYlNXwAAAAJ&hl=en
+    label: Google Scholar
   - icon: academicons/orcid
     url: https://orcid.org/0000-0001-5778-3251
+    label: ORCID
 
 interests:
-  - Agentic and Human-Centered AI
-  - Multi-Agent Systems
-  - Self-Distillation and Recursive Self-Improvement
-  - Computer-Use Agents and Multimodal LLMs
-  - AI Safety and Trustworthy AI
-  - Robotics
-  - AI for Health
+  - Multi-Agent Coordination and Human-AI Interaction
+  - Self-Distillation, Post-Training, and RL
+  - Agent Evaluation and Trustworthy AI
 
 education:
   - area: Ph.D. in Computer Science
@@ -84,18 +99,22 @@ work:
     company_logo: ''
     date_start: 2026-08-01
     date_end: ''
+    focus: LLM simulation & evaluation
+    location: Seattle, WA
+    highlight: Research on LLM-based simulation, model training, and evaluation for applied AI systems.
     summary: |2-
-      - Develop and evaluate LLM-based behavioral simulations to support product experimentation.
-      - Build training and evaluation pipelines to compare predictions with observed behavior and inform experiment prioritization.
+      - Research on LLM-based simulation, model training, and evaluation for applied AI systems.
   - position: Research Intern
     company_name: "Microsoft AI / Microsoft Research"
     company_url: 'https://www.microsoft.com/en-us/research/'
     company_logo: ''
     date_start: 2026-05-26
     date_end: 2026-08-31
+    focus: Agentic memory & retrieval
+    location: Redmond, WA
+    highlight: Research on agentic memory and retrieval for LLM-based systems, with a focus on response quality, reliability, and efficiency.
     summary: |2-
-      - Developed LLM-based memory and retrieval prototypes to organize patient information.
-      - Benchmarked response quality, reliability, and computational efficiency to inform the design of health AI systems.
+      - Research on agentic memory and retrieval for LLM-based systems, with a focus on response quality, reliability, and efficiency.
 
   - position: Ph.D. Research Intern
     company_name: "Dolby Laboratories"
@@ -103,8 +122,11 @@ work:
     company_logo: ''
     date_start: 2025-05-19
     date_end: 2025-08-08
+    focus: Social multi-agent AI
+    location: Atlanta, GA
+    highlight: Built CompanionCast, combining conversational agents with spatial audio for social co-viewing, and an LLM-as-a-judge pipeline for agent alignment.
     summary: |2-
-      - Developed CompanionCast, a multi-agent conversational AI framework for social co-viewing, accepted at the ACM AI Summit.
+      - Built CompanionCast, a multi-agent conversational AI framework for social co-viewing, accepted at the ACM AI Leadership Summit 2026.
       - Integrated spatial audio processing into a multi-agent system to create immersive, realistic social interactions in group entertainment settings.
       - Implemented an LLM-as-the-judge evaluation pipeline to iterate on agent alignment and conversational quality.
   - position: Research
@@ -209,6 +231,12 @@ languages:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: 'Best Paper Award, Good Data @ AAAI 2025'
+    url: /publication/jin-scito-2-m-2024/
+    date: '2025-03-01'
+    awarder: Good Data Workshop, AAAI
+    summary: |
+      Scito2M, a 2 million-paper dataset for temporal scientometric analysis.
   - title: 'Mini-Seed Grant ($5,000)'
     date: '2025-09-01'
     awarder: College of Computing, Georgia Tech / Dolby
@@ -220,7 +248,7 @@ awards:
   - title: '1st Place, Graduate Poster Symposium (Junior Student category)'
     date: '2025-05-16'
     awarder: College of Computing, Georgia Institute of Technology
-  - title: 'Core77 Design Awards'
+  - title: 'Student Notable Interaction Award, Core77 Design Awards'
     date: '2022-06-01'
     awarder: Core77
     summary: |
@@ -247,17 +275,19 @@ awards:
   - title: 'Grace Hopper Celebration Student Registration Scholarship'
     date: '2020-09-01'
     awarder: AnitaB.org
+  - title: 'IMWUT Distinguished Paper Award'
+    url: /publication/zhang-optosense-2020/
+    date: '2020-09-01'
+    awarder: ACM IMWUT / UbiComp
+    summary: |
+      OptoSense, a self-powered ambient light sensing system.
   - title: "Dean's List"
     date: '2019-05-01'
     awarder: Georgia Tech
 ---
 
-## About Me
+I'm **Diana**, a Computer Science Ph.D. student at **Georgia Tech**, advised by [Prof. Josiah Hester](https://josiahhester.com/) in the Ka Moamoa Lab. I build and evaluate LLM agents, connecting **post-training and multi-agent coordination** with **human-centered interaction**.
 
-Yiyang "Diana" Wang is a Computer Science Ph.D. student at Georgia Tech, working in the Ka Moamoa Lab with Prof. Josiah Hester. She researches **agentic and human-centered AI**, with work on **multi-agent coordination**, **self-distillation**, **computer-use agents**, and responsible AI deployment. She studies how AI systems behave and fail in social and collaborative settings, and develops **post-training**, **evaluation**, and **interaction** methods that make them more reliable, steerable, and responsive to human needs.
+My research asks how agents can develop distinct capabilities, contribute to a group, and improve through experience. I study these questions through [MASCOT](/publication/mascot/) for collaborative companions, [UniSD](/publication/unisd/) for self-distillation, and [Science Utopia](/publication/science-utopia/) for simulated research ecosystems.
 
-A central thread of her work is designing and evaluating **multi-agent systems** that are collaborative, reliable, and grounded in human needs. She has built socio-collaborative AI companions that stay in character and contribute meaningfully ([MASCOT](/publication/mascot/), EMNLP 2026 Main, Oral; [CompanionCast](/publication/companioncast/), ACM AI Summit; and [CultivAgents](/publication/cultivagents/)), as well as LLM-agent frameworks to study scientific ecosystems ([Science Utopia](/publication/science-utopia/); [AgentReview](https://aclanthology.org/2024.emnlp-main.70/), EMNLP 2024 Oral). Her recent work also explores **self-distillation** ([UniSD](/publication/unisd/)), learning from persistent knowledge sources ([SourceLearn](/publication/sourcelearn/)), and evaluating **computer-use agents** serving diverse users ([PersonaCUABench](/publication/personacuabench/)).
-
-Complementing this, she develops multimodal sensing and machine learning systems for **health and social good**, translating raw signals into actionable insight — for example, fine-grained nicotine-intake estimation for smoking-cessation support ([PuffEM](/publication/wang-puff-em-ecigarette-sleeve-2025/), IEEE/ACM CHASE 2025). Across projects, she pairs rigorous **evaluation** and **human-centered design** with practical engineering (Python, ML pipelines, on-device systems) to ship research that drives product and real-world impact.
-
-She is currently an **Applied Scientist II Intern at Amazon** (since August 2026), developing LLM-based behavioral simulations for product experimentation. Previously, she worked on memory and retrieval for health AI at **Microsoft AI / Microsoft Research** (Summer 2026), multi-agent companions at **Dolby** (2025), and software engineering at Amazon (×2) and HubSpot. She is actively seeking **AI research / applied scientist** internship and full-time opportunities, and is always glad to discuss new ideas and collaborations. ☕️
+My industry research experience spans **Amazon**, **Microsoft AI / Microsoft Research**, and **Dolby**. My background combines a CMU master's in Human-Computer Interaction with research in language models, agent evaluation, and health sensing.

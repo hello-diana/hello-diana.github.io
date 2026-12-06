@@ -9,9 +9,6 @@ authors:
   - Alex Cabral
   - Josiah Hester
 
-author_notes:
-  - 'Lead author'
-
 date: '2026-05-22T00:00:00Z'
 doi: '10.48550/arXiv.2605.23193'
 publishDate: '2026-05-22T00:00:00Z'
@@ -22,7 +19,7 @@ publication_short: 'Preprint · Under submission'
 
 abstract: 'Gardening is critical to support well-being, cultural continuity, and food autonomy, yet existing digital tools often provide generic advice that overlooks gardeners'' skills, local ecologies, seasons, and cultural contexts. We introduce CultivAgents, a relationship-centered multi-agent system for personalized, socio-culturally grounded gardening support. Grounded in ethics of care, CultivAgents coordinates multiple specialized agents: an Experience Agent that adapts guidance to users'' skill levels, an Environmental Agent that grounds advice in local and seasonal conditions, and an Ethnobotanical Agent that connects plants to cultural knowledge and histories. We evaluated CultivAgents through a three-phase mixed-methods study with domain experts (n=3), HCI researchers (n=7), and community gardeners (n=5). Results suggest that CultivAgents helped gardeners translate interest into situated action, with community gardeners reporting increased confidence, motivation, and trust in acting on AI advice. The work advances relationship-centered AI, offering design implications for multi-agent systems that support food sovereignty, community resilience, and cultural preservation.'
 
-summary: 'A relationship-centered multi-agent system that coordinates experience, environmental, and ethnobotanical agents to deliver personalized, culturally grounded gardening support.'
+summary: 'Three specialized agents connect gardening advice to a person’s experience, local environment, and cultural knowledge. A three-phase study brings together domain experts, HCI researchers, and community gardeners.'
 
 tags:
   - Multi-Agent Systems
@@ -32,7 +29,6 @@ tags:
 
 featured: true
 weight: 40
-contribution: 'First author'
 
 url_pdf: 'https://arxiv.org/abs/2605.23193'
 url_project: 'https://hello-diana.github.io/CultivAgents/'

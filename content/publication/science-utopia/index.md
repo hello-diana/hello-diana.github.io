@@ -21,14 +21,13 @@ publication_types: ['article']
 publication: 'arXiv preprint — under submission'
 publication_short: 'Preprint · Under submission'
 doi: '10.48550/arXiv.2610.01257'
-summary: 'A persistent LLM-agent simulation of research, peer review, collaboration, and funding for studying how academic ecosystems evolve.'
+summary: 'A persistent multi-agent research ecosystem links peer review, collaboration, and funding across simulated years, enabling controlled studies of how institutional policies shape scientific progress.'
 tags:
   - Multi-Agent Systems
   - LLM Agents
   - Science of Science
 featured: true
 weight: 50
-contribution: 'Co-first author · Equal contribution'
 url_pdf: 'https://arxiv.org/abs/2610.01257'
 url_code: 'https://github.com/Ahren09/ScienceUtopia'
 url_project: 'https://Ahren09.github.io/ScienceUtopia'
@@ -42,5 +41,3 @@ image:
 **Science Utopia** is a persistent, closed-loop LLM-agent simulation for studying how academic research ecosystems evolve. Research direction, collaboration, submission, peer review, resubmission, citation, funding, and researcher attrition feed back into one another across simulated years.
 
 The framework supports controlled comparisons of institutional policies and research strategies. Its simulations examine how resubmission affects reviewer workload, how exploration shapes research impact and diversity, and how resource inequality emerges over time.
-
-**My role.** Co-first author, with equal contribution.

@@ -1,57 +1,46 @@
 [
-    { 
-        "date": "2025-09-15",
-         "text": "📄 <a href='https://arxiv.org/abs/2406.12708'>ProteinLLM Survey</a> paper accepted at EMNLP'25."
-    },
-    { 
-        "date": "2025-08-13",
-         "text": "📄 <a href='https://link.springer.com/article/10.1007/s43681-025-00797-3'>LLM Ethics Survey</a> paper published at <a href='https://link.springer.com/journal/43681'>AI and Ethics</a>."
-    },
-    { 
-        "date": "2025-06-02",
-         "text": "💼 Joined <a href='https://www.jpmorganchase.com/about/technology/research/ai'>J.P. Morgan AI Research</a> as a Research Scientist Intern."
-    },
-    { 
-        "date": "2025-05-01",
-         "text": "💼 <a href='https://arxiv.org/abs/2503.21460'>LLM Agent Survey</a> accepted at ACL 2025."
-    },
-    { 
-        "date": "2025-03-03",
-         "text": "🎉 SciEvo won the Best Paper Award at <a href='https://sites.google.com/servicenow.com/good-data-2025/program'>Good-Data @ AAAI'25 Workshop</a>."
-    },
-    { 
-        "date": "2024-11-26",
-         "text": "🎉 Selected as 1 of the 8 finalists for Roblox Graduate Fellowship."
-    },
-    { 
-        "date": "2024-09-20",
-         "text": "📄 <a href='https://arxiv.org/abs/2406.12708'>AgentReview</a> and <a href='https://arxiv.org/abs/2310.02469'>PrivacyMind</a> accepted to EMNLP'24 main track."
-    },
-    {
-        "date": "2024-07-15",
-        "text": "📄 1 paper <a href='https://arxiv.org/abs/2402.15988'>FairGAD</a> accepted at CIKM'24."
-    },
-
-    {
-        "date": "2024-05-15",
-        "text": "📄 2 papers <a href='https://arxiv.org/abs/2402.14154'>MM-Soc</a> and <a href='https://aclanthology.org/2024.acl-long.748/'>Proto-RM</a> accepted at ACL'24."
-    },
-    { 
-        "date": "2024-05-06",
-        "text": "💻 Joined Adobe Research as a Research Scientist Intern in San Jose, CA"
-
-    },
-    {
-        "date": "2024-05-01",
-        "text": "📄 1 paper <a href='https://arxiv.org/abs/2310.17512'>CompeteAI</a> accepted at ICML'24 Oral."
-    },
-    {
-        "date": "2024-04-01",
-        "text": "📢 Our <a href='https://arxiv.org/abs/2310.13132'>WebConf2024 Project</a> on Cross-Lingual Evaluation of LLMs is featured at <a href='https://www.scientificamerican.com/article/chatbots-medical-questions-language/'>Scientific American</a> and <a href='https://theworld.org/media/2024-04-02/chatbots-making-mistakes-when-translating-medical-advice-some-languages'>The World</a>"
-    },
-    
-    {
-        "date": "2024-01-23",
-        "text": "📄 1 paper <a href='https://arxiv.org/abs/2310.13132'>XLingEval</a> accepted at The Web Conference 2024"
-    }
+  {
+    "date": "2026-12-06",
+    "text": "Joining the <a href='/post/responsible-computing-doctoral-consortium/'>Doctoral Consortium at the 2026 Summit on Responsible Computing, AI, and Society</a> in Atlanta on December 7–8."
+  },
+  {
+    "date": "2026-10-16",
+    "text": "New preprints on <a href='/publication/personacuabench/'>computer-use agents for diverse personas</a>, <a href='/publication/sourcelearn/'>source learning</a>, and <a href='/publication/on-policy-distillation/'>vision-language distillation</a>."
+  },
+  {
+    "date": "2026-10-01",
+    "text": "<a href='/publication/science-utopia/'>Science Utopia</a> connects research, peer review, collaboration, and funding in a persistent multi-agent simulation. Preprint under submission."
+  },
+  {
+    "date": "2026-08-20",
+    "text": "<a href='/publication/mascot/'>MASCOT</a> accepted to EMNLP 2026 Main as an oral presentation."
+  },
+  {
+    "date": "2026-08-01",
+    "text": "Joined Amazon as an Applied Scientist II Intern in August 2026, working on LLM-based simulation, model training, and evaluation."
+  },
+  {
+    "date": "2026-05-26",
+    "text": "Research internship at Microsoft AI / Microsoft Research on agentic memory and retrieval for LLM-based systems."
+  },
+  {
+    "date": "2026-05-22",
+    "text": "<a href='/publication/cultivagents/'>CultivAgents</a> connects gardening advice to experience, environment, and cultural knowledge. Preprint under submission."
+  },
+  {
+    "date": "2026-05-07",
+    "text": "<a href='/publication/unisd/'>UniSD</a> presents a unified self-distillation framework for large language models. Preprint under submission."
+  },
+  {
+    "date": "2025-06-24",
+    "text": "<a href='/publication/wang-puff-em-ecigarette-sleeve-2025/'>PuffEM</a> was presented at ACM/IEEE CHASE 2025."
+  },
+  {
+    "date": "2025-05-19",
+    "text": "Ph.D. research internship at Dolby Laboratories, building <a href='/publication/companioncast/'>CompanionCast</a> with multi-agent conversation and spatial audio."
+  },
+  {
+    "date": "2025-05-16",
+    "text": "First place in the Junior Student category at Georgia Tech's College of Computing Graduate Poster Symposium."
+  }
 ]

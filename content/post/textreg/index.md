@@ -1,6 +1,6 @@
 ---
 title: 📝 New preprint — TextReg
-summary: Co-authored TextReg, a method for mitigating prompt distributional overfitting.
+summary: TextReg mitigates prompt distributional overfitting through regularized text-space optimization.
 date: 2026-05-20
 authors:
   - admin

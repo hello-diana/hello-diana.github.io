@@ -29,7 +29,7 @@ doi: 10.1145/3721201.3721393
 
 abstract: 'With the increasing prevalence of Electronic Nicotine Delivery Systems (ENDS), understanding vaping behaviors and nicotine intake is essential. Existing methods such as self-reports, gesture-based monitoring, and sensor-based methods lack reliability, adaptability, and real-time vaping event data. We introduce PuffEM, a low-power, versatile system that detects vaping events reliably using a touch sensor and on-the-surface magnetometer to estimate nicotine intake. Integrated with a mobile app, it collects sensor and contextual data, supporting vaping and addiction research and health interventions. Lab tests confirm PuffEM''s ability to detect vaping events, function across three ENDS devices, and estimate vaporized nicotine liquid. A five-day in-wild study demonstrated high usability and low burden, validating real-world feasibility. By combining specialized hardware (touch, magnetometer, IMU sensors) with a mobile platform, PuffEM enables reliable vaping detection, behavioral insights, and scalable smoking cessation interventions.'
 
-summary: 'A low-power wearable e-cigarette sleeve that combines a touch sensor and on-surface magnetometer to detect vaping events and estimate nicotine intake for smoking-cessation research.'
+summary: 'A low-power sensing sleeve and mobile app turn vaping signals into nicotine-intake estimates, evaluated across three e-cigarette devices and a five-day in-the-wild study.'
 
 tags:
 - Multimodal Sensing
@@ -38,7 +38,6 @@ tags:
 
 featured: true
 weight: 60
-contribution: 'Co-first author · Equal contribution'
 
 url_pdf: 'https://doi.org/10.1145/3721201.3721393'
 

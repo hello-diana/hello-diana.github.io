@@ -28,7 +28,7 @@ publication_short: 'Preprint · Under submission'
 
 abstract: 'Self-distillation (SD) offers a promising path for adapting large language models (LLMs) without relying on stronger external teachers. However, SD in autoregressive LLMs remains challenging because self-generated trajectories are free-form, correctness is task-dependent, and plausible rationales can still provide unstable or unreliable supervision. Existing methods mainly examine isolated design choices, leaving their effectiveness, roles, and interactions unclear. In this paper, we propose UniSD, a unified framework to systematically study self-distillation. UniSD integrates complementary mechanisms that address supervision reliability, representation alignment, and training stability, including multi-teacher agreement, EMA teacher stabilization, token-level contrastive learning, feature matching, and divergence clipping. Across six benchmarks and six models from three model families, UniSD reveals when self-distillation improves over static imitation, which components drive the gains, and how these components interact across tasks. Guided by these insights, we construct UniSD_full, an integrated pipeline that achieves the strongest overall performance, improving over the base model by +5.4 points and the strongest baseline by +2.8 points.'
 
-summary: 'A unified framework that systematically studies self-distillation for large language models, integrating complementary mechanisms for supervision reliability, representation alignment, and training stability.'
+summary: 'A systematic study across six models and six benchmarks turns complementary self-distillation mechanisms into one pipeline, improving overall performance by +5.4 points over base models and +2.8 over the strongest baseline.'
 
 tags:
   - Large Language Models
@@ -37,7 +37,6 @@ tags:
 
 featured: true
 weight: 30
-contribution: 'Co-first author · Equal contribution'
 
 url_pdf: 'https://arxiv.org/abs/2605.06597'
 url_code: 'https://github.com/Ahren09/UniSD'

@@ -1,0 +1,66 @@
+{{ $personPage := site.GetPage (printf "/authors/%s" (.wcBlock.content.username | default "admin")) }}
+{{ $person := $personPage.Params }}
+{{ $avatar := ($personPage.Resources.ByType "image").GetMatch "*avatar*" }}
+
+<div class="diana-profile">
+  <div class="diana-hero">
+    <aside class="diana-identity" aria-label="About Diana">
+      {{ with $avatar }}
+        {{ $image := .Fill "360x360 Center" }}
+        <img class="diana-avatar" src="{{ $image.RelPermalink }}" alt="Yiyang Diana Wang" width="180" height="180" fetchpriority="high">
+      {{ end }}
+      <p class="diana-name">Yiyang <span>“Diana”</span> Wang</p>
+      <p class="diana-role">{{ $person.role }}</p>
+      <p class="diana-affiliation">Georgia Institute of Technology</p>
+      <div class="diana-socials">
+        {{ range $person.profiles }}
+          <a href="{{ .url | safeURL }}" aria-label="{{ .label | default .icon }}">
+            {{ partial "functions/get_icon" (dict "name" .icon "attributes" "aria-hidden=\"true\"") }}
+          </a>
+        {{ end }}
+      </div>
+      <a class="diana-contact" href="mailto:ywang3420@gatech.edu">ywang3420@gatech.edu</a>
+    </aside>
+    <div class="diana-introduction">
+      <p class="diana-eyebrow">{{ $person.research_label }}</p>
+      <h1>{{ $person.headline }}</h1>
+      <div class="diana-bio">{{ $personPage.Content }}</div>
+      <div class="diana-actions">
+        <a class="diana-button diana-button-primary" href="/#projects">Explore my research <span aria-hidden="true">↗</span></a>
+        <a class="diana-button" href="mailto:ywang3420@gatech.edu">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="diana-recognition" aria-label="Selected research recognition">
+    {{ range $person.highlights }}
+      <a class="diana-recognition-item" href="{{ .url }}">
+        <strong>{{ .title }}</strong>
+        <span>{{ .detail }}</span>
+      </a>
+    {{ end }}
+  </div>
+
+  <div class="diana-industry-heading">
+    <h2>Research in practice</h2>
+    <p>Industry research across AI systems and human-centered applications.</p>
+  </div>
+  <div class="diana-industry">
+    {{ range first 3 $person.work }}
+      <article class="diana-industry-card">
+        <p class="diana-industry-date">
+          {{ if .date_end }}
+            {{ time.Format "Jan" .date_start }}–{{ time.Format "Jan 2006" .date_end }}
+          {{ else }}
+            <span class="diana-current-dot" aria-hidden="true"></span>{{ time.Format "Jan 2006" .date_start }}–present
+          {{ end }}
+        </p>
+        <h3>{{ .company_name }}</h3>
+        <p class="diana-industry-role">{{ .position }}</p>
+        <h4>{{ .focus }}</h4>
+        <p class="diana-industry-description">{{ .highlight }}</p>
+      </article>
+    {{ end }}
+  </div>
+  <a class="diana-text-link" href="#experience">Full experience and education <span aria-hidden="true">→</span></a>
+</div>
