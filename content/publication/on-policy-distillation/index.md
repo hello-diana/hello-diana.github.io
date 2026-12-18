@@ -5,11 +5,13 @@ authors:
   - Kefei Yan
   - Yiren Wang
   - admin
-date: '2026-10-14'
+# Use the conference year for citations and the preprint date for site visibility.
+date: '2027-01-01'
+hide_date: true
 publishDate: '2026-10-14'
-publication_types: ['article']
-publication: 'arXiv preprint — under submission'
-publication_short: 'Preprint · Under submission'
+publication_types: ['paper-conference']
+publication: 'International Conference on Learning Representations (ICLR 2027)'
+publication_short: 'ICLR 2027'
 doi: '10.48550/arXiv.2610.20989'
 summary: 'A study of how teacher reliability shapes the accuracy and completion behavior learned through on-policy distillation in vision-language models.'
 tags:

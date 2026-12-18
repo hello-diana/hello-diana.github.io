@@ -28,6 +28,11 @@ tags:
 featured: true
 weight: 90
 url_pdf: 'https://arxiv.org/abs/2610.02150'
+image:
+  caption: 'SourceLearn framework, reproduced from Figure 2 of the paper.'
+  focal_point: 'Smart'
+  preview_only: false
+  alt_text: 'SourceLearn framework showing initial source-model construction, self-directed source learning, task-guided source learning, and source-model activation for downstream tasks.'
 ---
 
 **SourceLearn** studies how LLM agents can progressively learn from a persistent authoritative source. It builds a reusable source model that represents how knowledge is structured, interpreted, and applied.
